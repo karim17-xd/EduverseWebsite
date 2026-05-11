@@ -1,0 +1,281 @@
+/* ========= BODY ========= */
+
+body {
+    padding-top: 75px; 
+}
+
+/* ========= NAVBAR & NAVIGATION ========= */
+
+.navbar {
+    width: 100%;
+    padding: 0 2rem;
+    height: 75px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+
+    background: var(--bg-color);
+    border-bottom: 1px solid var(--border-color);
+    backdrop-filter: blur(16px);
+    transition: var(--transition);
+}
+
+/* ========= LOGO ========= */
+
+.logo {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: .02em;
+
+    color: var(--primary-color);
+    text-shadow: 0 0 20px var(--primary-glow);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* ========= NAV LINKS (CENTER) ========= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    position: absolute;   /* 3shan yb2a centered f el navbar */
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-links a {
+    font-size: .875rem;
+    font-weight: 500;
+
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: var(--transition);
+
+    position: relative;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    box-shadow: 0 0 8px var(--primary-color);
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active { color: var(--primary-color); }
+
+.nav-links a:hover::after,
+.nav-links a.active::after { width: 100%; }
+
+/* ========= NAV ACTIONS (RIGHT) ========= */
+/* el group bta3 el user icon wel theme btn 3ala el yemeen */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ========= ICONS ========= */
+
+.theme-btn i,
+.user-profile-link i {
+    font-size: 1.25rem;
+    color: var(--primary-color);
+    pointer-events: none;
+}
+
+/* =========================
+   ICON BUTTONS
+========================= */
+
+.theme-btn,
+.user-profile-link,
+.logout-btn{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 14px;
+
+    border-radius: 12px;
+    border: 1px solid #222;
+
+    background: #111;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.theme-btn:hover,
+.user-profile-link:hover,
+.logout-btn:hover{
+    background: #1b1b1b;
+    border-color: #00ff99;
+}
+
+/* =========================
+   ICONS
+========================= */
+/* ========= ICONS ========= */
+
+.theme-btn i,
+.user-profile-link i {        
+    font-size: 20px;          
+}
+
+/* =========================
+   PROFILE LINK
+========================= */
+
+.user-profile-link{
+    text-decoration: none;
+}
+/* CARD */
+.glass-card {
+    background: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 25px;
+}
+
+/* PROFILE HEADER */
+.profile-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.user-meta {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-icon {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border-color);
+    color: var(--primary-color);
+} 
+
+/* FORM */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    border-radius: 8px;
+    outline: none;
+}
+
+.btn {
+    background: var(--primary-color);
+    color: black;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* LIST */
+.list-card {
+    background: rgba(255,255,255,0.02);
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    font-size: 12px;
+    margin: 5px 5px 0 0;
+    color: var(--text-muted);
+}
+
+.section-title {
+    margin-top: 20px;
+    color: var(--primary-color);
+}
+
+.small {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.input-group
+{
+    position: relative;
+    width: 100%;
+}
+
+.input-group input{
+    width: 100%;
+    padding: 14px 45px 14px 15px;
+}
+
+.input-group i{
+    position: absolute;
+
+    right: 15px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    cursor: pointer;
+    font-size: 20px;
+}
+
+#saveChange
+{
+    margin-top: 20px;
+    width: 100%;
+}
+#logoutBtn
+{
+    gap: 8px;
+    margin-top: 20px;
+    position: relative;
+    width: 100%;
+}
